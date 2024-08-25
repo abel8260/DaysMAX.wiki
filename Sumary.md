@@ -29,7 +29,7 @@ Here’s a summary with 10 topics about the DaysMAX classic module:
 <b>Link: </b>https://github.com/abel8260/DaysMAX/wiki/User-Input.<br/>
 
 ### A6. **Efficiency**: 
-<b> Overview: </b>
+<b> Overview: </b> Efficiency in software development is crucial for creating fast, maintainable, and resource-efficient applications. Leveraging concise calculations and optimizing memory usage. By integrating these practices, developers can enhance performance, reduce redundancy, and ensure that their solutions are both effective and scalable. Small, thoughtful optimizations in the structure and logic of a program can have a significant impact on its overall efficiency and maintainability.<br/>
 <b> Link: </b> https://github.com/abel8260/DaysMAX/wiki/Efficiency.
 
 ### 7. **Expandability**: Future-proof for adding new features.
