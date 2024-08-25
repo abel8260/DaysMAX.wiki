@@ -8,3 +8,5 @@ One of the key features of our Days Counter is its simplicity. The code is desig
 In addition to its core functionality, our C++ Days Counter is highly customizable. You can easily extend it to include features like handling different time zones, accounting for leap years, or even integrating it with other C++ projects. The modular design of the code encourages experimentation and growth, making it a versatile tool for various applications. Whether you're working on a personal project or a professional assignment, this counter is a solid foundation to build upon.<br/>
 
 The code is open-source and freely available, so you can modify and share it as you see fit. We encourage feedback and contributions to make the tool even better. <br/>
+
+Next page: https://github.com/abel8260/DaysMAX/wiki/Sumary <br/>
