@@ -13,7 +13,10 @@ Here’s a summary with 10 topics about the DaysMAX classic module:
 <b>Overview:</b> This flexibility enables users to configure the tool to better suit their specific context, whether it's altering display formats, setting reminders, or adjusting intervals. By tailoring the settings, users can optimize functionality to fit their unique needs, enhancing usability and effectiveness in managing tasks or tracking progress.<br/>
 <b>Link:</b> https://github.com/abel8260/DaysMAX/wiki/Customizable-Interface<br/>
 
-### 3. **Strategy Design Pattern**: Supports multiple calculation methods.
+### A3. **Strategy Design Pattern**: 
+
+<b>Overview:</b> The **Strategy Design Pattern** in C++ facilitates swapping algorithms or strategies dynamically. Using metaprogramming, such as template specialization or constexpr functions, allows the pattern to select and apply various calculation methods at compile-time. This approach ensures efficient runtime performance by resolving strategy choices during compilation, reducing overhead. By leveraging C++'s type traits and template mechanisms, you can define multiple calculation strategies and switch between them seamlessly, enhancing code flexibility and maintainability.<br/>
+<b>Link:</b> <br/>
 
 ### 4. **Modularity**: Easy to integrate into other projects.
 
