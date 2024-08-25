@@ -21,7 +21,7 @@ Here’s a summary with 10 topics about the DaysMAX classic module:
 ### A4. **Modularity**: <br/>
 
 <b> Overview: </b> Modularity breaks down a system into independent components, enhancing code organization and ease of maintenance. In a C++ Days Counter, it allows specific features, like date handling, to be modified without affecting the core functionality. The `daymax` code exemplifies this, making the counter easy to update, extend, and troubleshoot.<br/>
-<b> Link: </b> <br/>
+<b> Link:</b> https://github.com/abel8260/DaysMAX/wiki/Modularity<br/>
 
 ### 5. **User Input**: Accepts day, month, and year for calculations.
 
