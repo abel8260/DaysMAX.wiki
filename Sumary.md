@@ -2,8 +2,8 @@ Here’s a summary with 10 topics about the DaysMAX classic module:
 
 ### 1. **Purpose**: 
 
-Overview: Calculates the number of days between two dates.
-Link:
+<b>Overview:</b> Calculates the number of days between two dates.<br/>
+<b>Link:</b>
 
 ### 2. **Customizable Interface**: Users can adjust settings for specific needs.
 
