@@ -28,7 +28,9 @@ Here’s a summary with 10 topics about the DaysMAX classic module:
 <b> Overview: </b> The code defines a process for calculating the difference in days between two dates using a simplified calendar model. It breaks down the year, month, and day into total day counts: `(ano - 1) * 360` for the year, `(mes - 1) * 30` for the month, and directly adds the day. The difference between the two calculated dates is then outputted.</br>
 <b>Link: </b>https://github.com/abel8260/DaysMAX/wiki/User-Input.<br/>
 
-### 6. **Efficiency**: Optimized for fast performance.
+### A6. **Efficiency**: 
+<b> Overview: </b>
+<b> Link: </b> https://github.com/abel8260/DaysMAX/wiki/Efficiency.
 
 ### 7. **Expandability**: Future-proof for adding new features.
 
