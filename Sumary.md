@@ -23,10 +23,10 @@ Here’s a summary with 10 topics about the DaysMAX classic module:
 <b> Overview: </b> Modularity breaks down a system into independent components, enhancing code organization and ease of maintenance. In a C++ Days Counter, it allows specific features, like date handling, to be modified without affecting the core functionality. The `daymax` code exemplifies this, making the counter easy to update, extend, and troubleshoot.<br/>
 <b> Link:</b> https://github.com/abel8260/DaysMAX/wiki/Modularity<br/>
 
-### 5. **User Input**: Accepts day, month, and year for calculations.
+### A5. **User Input**: Accepts day, month, and year for calculations.
 
 <b> Overview: </b> The code defines a process for calculating the difference in days between two dates using a simplified calendar model. It breaks down the year, month, and day into total day counts: `(ano - 1) * 360` for the year, `(mes - 1) * 30` for the month, and directly adds the day. The difference between the two calculated dates is then outputted.</br>
-<b>Link: </b>
+<b>Link: </b>https://github.com/abel8260/DaysMAX/wiki/User-Input.<br/>
 
 ### 6. **Efficiency**: Optimized for fast performance.
 
