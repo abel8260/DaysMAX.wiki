@@ -33,7 +33,7 @@ Here’s a summary with 10 topics about the DaysMAX classic module:
 <b> Link: </b> https://github.com/abel8260/DaysMAX/wiki/Efficiency.<br/>
 
 ### A7. **Expandability**: Future-proof for adding new features.
-<b> Overview: </b> Expandability refers to the ability of a system, application, or codebase to accommodate future growth or enhancements without requiring significant changes to its core structure. This quality ensures that new features or components can be added with minimal disruption, allowing the system to evolve smoothly as needs change. An expandable design often involves modular architecture, where independent modules can be updated or extended individually, making the overall system more adaptable and resilient to future requirements.
+<b> Overview: </b> Expandability refers to the ability of a system, application, or codebase to accommodate future growth or enhancements without requiring significant changes to its core structure. This quality ensures that new features or components can be added with minimal disruption, allowing the system to evolve smoothly as needs change. An expandable design often involves modular architecture, where independent modules can be updated or extended individually, making the overall system more adaptable and resilient to future requirements.<br/>
 <b> Link: </b> https://github.com/abel8260/DaysMAX/wiki/Expandability.<br/>
 
 ### 8. **User Experience**: Focused on a smooth, intuitive UI.<br/>
