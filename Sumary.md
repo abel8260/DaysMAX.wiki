@@ -1,5 +1,7 @@
 Here’s a summary with 10 topics about the DaysMAX classic module:
-## A) DayMAX:
+## A) DayMAX:<br/>
+
+<b>Overview:</b>DaysMAX is a text-based data counter designed to calculate the number of days between specific dates. The project showcases an efficient use of modular programming, making it a robust and scalable solution for date calculations.<br/>
 
 ### 1. **Purpose**: 
 
