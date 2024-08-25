@@ -25,6 +25,9 @@ Here’s a summary with 10 topics about the DaysMAX classic module:
 
 ### 5. **User Input**: Accepts day, month, and year for calculations.
 
+<b> Overview: </b> The code defines a process for calculating the difference in days between two dates using a simplified calendar model. It breaks down the year, month, and day into total day counts: `(ano - 1) * 360` for the year, `(mes - 1) * 30` for the month, and directly adds the day. The difference between the two calculated dates is then outputted.</br>
+<b>Link: </b>
+
 ### 6. **Efficiency**: Optimized for fast performance.
 
 ### 7. **Expandability**: Future-proof for adding new features.
