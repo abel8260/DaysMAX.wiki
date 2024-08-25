@@ -1,4 +1,5 @@
 Here’s a summary with 10 topics about the DaysMAX classic module:
+## A) DayMAX:
 
 ### 1. **Purpose**: 
 
