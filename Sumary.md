@@ -5,8 +5,8 @@ Here’s a summary with 10 topics about the DaysMAX classic module:
 
 ### 1. **Purpose**: 
 
-<b>Overview:</b> Calculates the number of days between two dates.<br/>
-<b>Link:</b>
+<b>Overview:</b> A counter of days is a simple tool for tracking the passage of time. It can be used to monitor the duration of events or deadlines, making it easier to see how much time has elapsed or remains. This can be helpful in various contexts, such as project management, personal goals, or academic schedules. By providing a clear count, it supports time management and planning without additional features or distractions.<br/>
+<b>Link:</b> https://github.com/abel8260/DaysMAX/wiki/Purpose-DayMAX-classic.<br/>
 
 ### 2. **Customizable Interface**: Users can adjust settings for specific needs.
 
