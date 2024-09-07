@@ -39,3 +39,5 @@ Here’s a summary with 10 topics about the DaysMAX classic module:
 ### A8. **User Experience**: Focused on a smooth, intuitive UI.<br/>
 <b> Overview: </b> This code provides a simple CLI for users to input dates, but the UX could be smoother by offering clearer prompts and validations for user input. For example, the prompts for day, month, and year could display better formatting instructions. From a UI perspective, using the same text-based interface, adding separators or even date formatting examples could reduce user confusion. Automating input validation for incorrect dates or non-numeric entries would improve both UX and UI, making interactions smoother.<br/>
 <b> Link: </b> https://github.com/abel8260/DaysMAX/wiki/User-Experience.<br/>
+
+## B) DayMAXmin:<br/>
