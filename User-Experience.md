@@ -1,0 +1,5 @@
+This code offers a basic user interface where users input day, month, and year values. While functional, the user experience (UX) design can be significantly improved. Currently, the interface relies on a command-line interface (CLI) where prompts are shown one after the other, which may confuse users who are unfamiliar with the format. <br/>
+
+Another consideration is feedback to the user. In its current state, the program lacks meaningful feedback if a user inputs incorrect data. A good UX design should anticipate user mistakes and guide them toward success. For instance, if a user enters a month that doesn't exist (e.g., 13), the system should provide an error message and prompt the user to enter a valid month. Additionally, confirming inputs after they are entered would enhance the UX. <br/>
+
+The flow of interaction also plays a critical role in UX design. As the current program stands, it asks for each input separately without an overview of what the user is trying to achieve. To improve the experience, a form-like structure where all inputs are collected at once could reduce cognitive load. <br/>
