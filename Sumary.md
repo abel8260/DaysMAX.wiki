@@ -41,3 +41,45 @@ Here’s a summary with 10 topics about the DaysMAX classic module:
 <b> Link: </b> https://github.com/abel8260/DaysMAX/wiki/User-Experience.<br/>
 
 ## B) DayMAXmin:<br/>
+Here is an analysis of your code in 10 simple topics:
+
+### B1. **Classes `Day`, `Day2`, `DayOc`, and `DayMAX`**
+<b> Overview: </b>`Day` is the base class that holds day, month, and year attributes.`DayOc` and `DayMAX` both inherit from `Day` and provide methods for counting the total number of days since the beginning of a hypothetical year where each year has 360 days, and each month has 30 days. `Day2` is unused in the current code.
+
+### B2. **Data Members**
+- The `Day` class has three public integer data members: `dia`, `mes`, and `ano` to store day, month, and year. 
+- Similarly, `Day2` has corresponding `dia2`, `mes2`, and `ano2` members.
+- These classes are used to represent date information.
+
+### B3. **Method `counterDayOc` in `DayOc`**
+- The method `counterDayOc` takes a date (`dayano`, `daymes`, `dayday`) as parameters and calculates the total number of days assuming a year has 360 days and a month has 30 days.
+- Formula: `(years - 1) * 360 + (months - 1) * 30 + days`.
+
+### B4. **Method `counterDayMAX` in `DayMAX`**
+- Similar to `counterDayOc`, the `counterDayMAX` method calculates the total number of days since the start of a year based on `year`, `month`, and `day`.
+- It follows the same logic, using a 360-day year and 30-day months.
+
+### B5. **Input Collection**
+- In the `main()` function, the program collects inputs from the user for two different dates: `day3`, `mes3`, `year3` (for DayOc) and `day4`, `mes4`, `year4` (for DayMAX).
+- These inputs represent two different date values for further calculation.
+
+### B6. **Date Difference Calculation**
+- The program calculates the total number of days for both the `DayOc` and `DayMAX` dates using the methods `counterDayOc` and `counterDayMAX`.
+- Then, a lambda function calculates the difference between these two day counts (`Max - Oc`).
+
+### B7. **Lambda Function**
+- The lambda function `[](int a, int b)->int` directly calculates the difference between two day counts, with the expression `(b - a)` inside.
+- This is used to compute the difference between `Max` and `Oc` values.
+
+### B8. **Output**
+- The program outputs the difference in days using `std::cout`.
+- It prints `"The diff is: "` followed by the number of days' difference between the two provided dates.
+
+### B9. **Hypothetical 360-Day Calendar**
+- The code operates under the assumption that every year has 360 days and every month has 30 days.
+- This simplifies date calculations and avoids the complexities of varying month lengths or leap years.
+
+### B10. **Improvements**
+- **Unused Class**: The class `Day2` is declared but not used anywhere in the code.
+- **Naming**: Consider more descriptive variable names. For example, `D3` and `D4` could be renamed to `DayOcInstance` and `DayMaxInstance` for clarity.
+- **Error Handling**: Adding validation for user inputs (e.g., checking for valid day/month values) could improve the robustness of the code.
