@@ -44,7 +44,8 @@ Here’s a summary with 10 topics about the DaysMAX classic module:
 Here is an analysis of your code in 10 simple topics:
 
 ### B1. **Classes `Day`, `Day2`, `DayOc`, and `DayMAX`**
-<b> Overview: </b>`Day` is the base class that holds day, month, and year attributes.`DayOc` and `DayMAX` both inherit from `Day` and provide methods for counting the total number of days since the beginning of a hypothetical year where each year has 360 days, and each month has 30 days. `Day2` is unused in the current code.
+<b> Overview: </b>`Day` is the base class that holds day, month, and year attributes.`DayOc` and `DayMAX` both inherit from `Day` and provide methods for counting the total number of days since the beginning of a hypothetical year where each year has 360 days, and each month has 30 days. `Day2` is unused in the current code.<br/>
+<b>Link: <b/>https://github.com/abel8260/DaysMAX/wiki/Classes-Day,-Day2,-DayOc,-and-DayMAX.<br/>
 
 ### B2. **Data Members**
 - The `Day` class has three public integer data members: `dia`, `mes`, and `ano` to store day, month, and year. 
