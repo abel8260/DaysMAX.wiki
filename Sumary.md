@@ -48,9 +48,8 @@ Here is an analysis of your code in 10 simple topics:
 <b>Link: <b/>https://github.com/abel8260/DaysMAX/wiki/Classes-Day,-Day2,-DayOc,-and-DayMAX.<br/>
 
 ### B2. **Data Members**
-- The `Day` class has three public integer data members: `dia`, `mes`, and `ano` to store day, month, and year. 
-- Similarly, `Day2` has corresponding `dia2`, `mes2`, and `ano2` members.
-- These classes are used to represent date information.
+<b>Overview:<b/> The `Day` class has three public integer data members: `dia`, `mes`, and `ano` to store day, month, and year. Similarly, `Day2` has corresponding `dia2`, `mes2`, and `ano2` members. These classes are used to represent date information.<br/>
+<b>Link: <b/>https://github.com/abel8260/DaysMAX/wiki/Data-members.<br/>
 
 ### B3. **Method `counterDayOc` in `DayOc`**
 - The method `counterDayOc` takes a date (`dayano`, `daymes`, `dayday`) as parameters and calculates the total number of days assuming a year has 360 days and a month has 30 days.
