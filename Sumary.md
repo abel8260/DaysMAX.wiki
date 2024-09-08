@@ -60,8 +60,8 @@ Here is an analysis of your code in 10 simple topics:
 <b>Link: </b> https://github.com/abel8260/DaysMAX/wiki/Method-counterDayMAX-in-DayMAX. <br/>
 
 ### B5. **Input Collection**
-- In the `main()` function, the program collects inputs from the user for two different dates: `day3`, `mes3`, `year3` (for DayOc) and `day4`, `mes4`, `year4` (for DayMAX).
-- These inputs represent two different date values for further calculation.
+<b>Overview: </b> The input collection in the code uses `std::cin` and `std::cout` to gather two sets of date values: day, month, and year for both the "Max" and "Min" dates. This user input is essential for the program’s date calculations, feeding directly into the methods that compute the total number of days passed. The process is simple and intuitive, with clear prompts for each part of the date, ensuring the user can easily input the required information. The data gathered through this process is then used for calculating and comparing the two dates.<br/> 
+<b>Link: </b> https://github.com/abel8260/DaysMAX/wiki/Input-collection.<br/>
 
 ### B6. **Date Difference Calculation**
 - The program calculates the total number of days for both the `DayOc` and `DayMAX` dates using the methods `counterDayOc` and `counterDayMAX`.
