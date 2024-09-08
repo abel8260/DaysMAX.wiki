@@ -52,9 +52,9 @@ Here is an analysis of your code in 10 simple topics:
 <b>Link: <b/>https://github.com/abel8260/DaysMAX/wiki/Data-members.<br/>
 
 ### B3. **Method `counterDayOc` in `DayOc`**
-- The method `counterDayOc` takes a date (`dayano`, `daymes`, `dayday`) as parameters and calculates the total number of days assuming a year has 360 days and a month has 30 days.
+<b>Overview:<b/> The `counterDayOc` method in the `DayOc` class calculates the total number of days that have passed since the start of a 360-day year model by taking the year, month, and day as inputs. It simplifies date calculations by assuming each year has 360 days and each month has 30 days, which eliminates the complexities of varying month lengths and leap years. The formula `(dayano-1) * 360 + (daymes-1) * 30 + dayday` normalizes the date into a single cumulative integer, allowing easy comparison between dates. While this approach is efficient for quick date difference calculations, it introduces some inaccuracies when applied to real-world dates due to its simplified calendar system. Despite these limitations, the method works well within the code's focus on simplified comparisons, offering an easy way to compute date differences in the context of the program.
 - Formula: `(years - 1) * 360 + (months - 1) * 30 + days`.
-
+<b>Link:<b/> https://github.com/abel8260/DaysMAX/wiki/Method-counterDayOc-in-DayOc.
 ### B4. **Method `counterDayMAX` in `DayMAX`**
 - Similar to `counterDayOc`, the `counterDayMAX` method calculates the total number of days since the start of a year based on `year`, `month`, and `day`.
 - It follows the same logic, using a 360-day year and 30-day months.
