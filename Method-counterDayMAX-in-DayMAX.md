@@ -1,0 +1,13 @@
+The `counterDayMAX` method in the `DayMAX` class is quite similar to `counterDayOc`. It calculates the total number of days that have passed since the start of a 360-day year using the inputs of year, month, and day. Like `counterDayOc`, it assumes that each year consists of 360 days and each month has 30 days, simplifying date calculations. This method returns the total day count, making it easier to compare different dates using a single integer.<br/>
+
+The formula `(day2ano2-1) * 360 + (day2mes2-1) * 30 + day2day2` follows the same structure as the one in `DayOc`. By subtracting 1 from the year and month, it ensures that the first year and month start from zero. Multiplying the year by 360 converts it into days, and multiplying the month by 30 does the same for months. The day is then added to complete the total number of days since a base reference point.<br/>
+
+This method is particularly useful for normalizing dates to compare them. Since it eliminates the complexities of leap years and varying month lengths, it allows the program to handle date calculations more easily. However, just like `counterDayOc`, it operates under the assumption of a 360-day calendar, which leads to inaccuracies when applied to real-world dates.<br/>
+
+The `DayMAX` class inherits from the base `Day` class, which contains the basic attributes for day, month, and year. `DayMAX` extends this functionality by adding the `counterDayMAX` method, allowing for date calculations based on its simplified 360-day model. This inheritance structure provides a clear way to organize the date data while adding specific functionality for calculations.<br/>
+
+In practice, `counterDayMAX` serves as an efficient tool for finding the difference between two dates. By converting the dates into a comparable format, the program can quickly calculate the difference in days. The simplicity of the method makes it suitable for the program’s needs, even though it may not be accurate for all real-world date comparisons.<br/>
+
+The focus of `counterDayMAX` is on quick and straightforward date calculations. It works well within the program's logic but could lead to errors when used outside the context of this 360-day calendar model. Its primary advantage lies in its simplicity, but this also limits its applicability in scenarios requiring more precise date handling.<br/>
+
+In conclusion, the `counterDayMAX` method provides an easy way to calculate date differences within the program. While it is limited by the assumption of a 360-day year, it is useful for the specific needs of the code. Its structure mirrors `counterDayOc`, ensuring consistency across the program's date-handling methods.<br/>
