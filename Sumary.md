@@ -68,8 +68,8 @@ Here is an analysis of your code in 10 simple topics:
 <b>Link:</b> https://github.com/abel8260/DaysMAX/wiki/The-date-calculation<br/>
 
 ### B7. **Lambda Function**
-- The lambda function `[](int a, int b)->int` directly calculates the difference between two day counts, with the expression `(b - a)` inside.
-- This is used to compute the difference between `Max` and `Oc` values.
+<b>Overview: </b> In the provided code, a lambda function is used to calculate the difference between two dates in terms of days. It takes two integer inputs `a` and `b`, subtracts `a` from `b`, and returns the result. The lambda is defined and immediately invoked with the values `Oc` and `Max`, which are computed from the classes `DayOc` and `DayMAX`. This approach keeps the function concise and localized within the `main()` function, making the logic more streamlined and easy to follow.<br/>
+<b>Link: </b> https://github.com/abel8260/DaysMAX/wiki/Lambda-Function-in-DaysMAX.<br/>
 
 ### B8. **Output**
 - The program outputs the difference in days using `std::cout`.
