@@ -56,8 +56,8 @@ Here is an analysis of your code in 10 simple topics:
 <b>Link:</b> https://github.com/abel8260/DaysMAX/wiki/Method-counterDayOc-in-DayOc.<br/>
 
 ### B4. **Method `counterDayMAX` in `DayMAX`**
-- Similar to `counterDayOc`, the `counterDayMAX` method calculates the total number of days since the start of a year based on `year`, `month`, and `day`.
-- It follows the same logic, using a 360-day year and 30-day months.
+<b>Overview: </b> The `counterDayMAX` method in the `DayMAX` class calculates the total number of days using a simplified 360-day year model, converting year, month, and day inputs into a cumulative day count for easy comparison. The class inherits from `Day`, which provides basic date attributes, and extends it by adding the calculation method. Though efficient for simplified date calculations, the method assumes a fixed 360-day year, limiting its accuracy for real-world scenarios.<br/>
+<b>Link: </b> https://github.com/abel8260/DaysMAX/wiki/Method-counterDayMAX-in-DayMAX. <br/>
 
 ### B5. **Input Collection**
 - In the `main()` function, the program collects inputs from the user for two different dates: `day3`, `mes3`, `year3` (for DayOc) and `day4`, `mes4`, `year4` (for DayMAX).
