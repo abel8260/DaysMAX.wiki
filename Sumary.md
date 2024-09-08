@@ -65,7 +65,7 @@ Here is an analysis of your code in 10 simple topics:
 
 ### B6. **Date Difference Calculation**
 <b>Overview:</b> The code calculates the difference between two dates by converting them into cumulative day counts based on a simplified 360-day year model. It uses the counterDayOc and counterDayMAX methods to compute the total number of days passed for each input date, assuming each year has 360 days and each month 30 days. Once these day counts are obtained, a lambda function subtracts one from the other to determine the difference in days. This method provides a quick and straightforward way to compare dates within the program.<br/>
-Link:<br/>
+<b>Link:</b> https://github.com/abel8260/DaysMAX/wiki/The-date-calculation<br/>
 
 ### B7. **Lambda Function**
 - The lambda function `[](int a, int b)->int` directly calculates the difference between two day counts, with the expression `(b - a)` inside.
