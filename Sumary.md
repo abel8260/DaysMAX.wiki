@@ -72,8 +72,8 @@ Here is an analysis of your code in 10 simple topics:
 <b>Link: </b> https://github.com/abel8260/DaysMAX/wiki/Lambda-Function-in-DaysMAX.<br/>
 
 ### B8. **Output**
-- The program outputs the difference in days using `std::cout`.
-- It prints `"The diff is: "` followed by the number of days' difference between the two provided dates.
+<b>Overview: </b> The given code calculates the difference in days between two dates using a simplified system where each year is assumed to have 360 days, and each month 30 days. The user inputs two dates: the "Max" (maximum date) and "Min" (minimum date). The `DayOc` and `DayMAX` classes compute the total number of days since a reference date for each of these inputs. A lambda function then calculates the difference between these two day counts. The result, which represents the number of days between the two dates, is printed as the output.<br/>
+<b>Link: </b> .<br/>
 
 ### B9. **Hypothetical 360-Day Calendar**
 - The code operates under the assumption that every year has 360 days and every month has 30 days.
