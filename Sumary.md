@@ -81,4 +81,4 @@ Here is an analysis of your code in 10 simple topics:
 
 ### B10. **Improvements**
 <b>Overview: </b> In the code provided, the class `Day2` is declared but never used, which could be considered unnecessary unless planned for future use. Naming conventions like `day3`, `mes3`, `year3`, etc., could be more descriptive to enhance readability (e.g., `maxDay`, `maxMonth`, `maxYear`). Error handling is also absent, which is crucial for user input validation; for example, no checks are made to ensure valid dates are entered, leading to potential runtime issues. Implementing error handling (e.g., input ranges or exceptions) would make the code more robust and user-friendly.<br/>
-<b>Link: </b> . <br/>
+<b>Link: </b> https://github.com/abel8260/DaysMAX/wiki/Improvements.<br/>
