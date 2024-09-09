@@ -80,6 +80,5 @@ Here is an analysis of your code in 10 simple topics:
 <b>Link: </b>https://github.com/abel8260/DaysMAX/wiki/Hypothetical-360%E2%80%90Day-Calendar.<br/>
 
 ### B10. **Improvements**
-- **Unused Class**: The class `Day2` is declared but not used anywhere in the code.
-- **Naming**: Consider more descriptive variable names. For example, `D3` and `D4` could be renamed to `DayOcInstance` and `DayMaxInstance` for clarity.
-- **Error Handling**: Adding validation for user inputs (e.g., checking for valid day/month values) could improve the robustness of the code.
+<b>Overview: </b> In the code provided, the class `Day2` is declared but never used, which could be considered unnecessary unless planned for future use. Naming conventions like `day3`, `mes3`, `year3`, etc., could be more descriptive to enhance readability (e.g., `maxDay`, `maxMonth`, `maxYear`). Error handling is also absent, which is crucial for user input validation; for example, no checks are made to ensure valid dates are entered, leading to potential runtime issues. Implementing error handling (e.g., input ranges or exceptions) would make the code more robust and user-friendly.<br/>
+<b>Link: </b> . <br/>
