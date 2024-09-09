@@ -77,7 +77,7 @@ Here is an analysis of your code in 10 simple topics:
 
 ### B9. **Hypothetical 360-Day Calendar**
 <b>Overview: </b> The code uses a hypothetical 360-day calendar system, where each year has 360 days and each month has 30 days, to simplify date calculations. This system closely resembles the financial 360-day calendar, commonly used in accounting and finance, known as the "Banker's Rule" or "30/360 method." Financial institutions often use this method to calculate interest or bond yields, as it simplifies the math for interest accrual over time. While not accurate for real-world date tracking, the 360-day approach is practical in specific financial scenarios, aligning with the code's simplified date difference calculations.<br/>
-<b>Link: </b> .<br/>
+<b>Link: </b>https://github.com/abel8260/DaysMAX/wiki/Hypothetical-360%E2%80%90Day-Calendar.<br/>
 
 ### B10. **Improvements**
 - **Unused Class**: The class `Day2` is declared but not used anywhere in the code.
